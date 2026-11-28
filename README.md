@@ -2,7 +2,7 @@
 
 Data analyst and AI automation builder. I turn messy business data into dashboards, workflows, and agents that teams can actually use.
 
-I have 11 years in data analysis and engineering across capital markets, finance, and real estate research. Recent work includes dashboards tracking $1.2B in fixed income, reporting tied to a $10MM+ monthly lift in capital raised, a 20% improvement in return on ad spend, and 30% more accurate reporting.
+I have 11 years in data analysis and engineering across capital markets, finance, and real estate research. I find where reporting and processes break down, then build the dashboards and automation that fix them, with results leadership can measure: more capital raised, better return on ad spend, and faster, more accurate reporting.
 
 ## What I build
 
