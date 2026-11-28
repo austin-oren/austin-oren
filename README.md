@@ -54,4 +54,3 @@ The same portfolio repo also includes a SaaS sales HTML dashboard plus domain sa
 ## Contact
 
 - Upwork: [Jon O. on Upwork](https://www.upwork.com/freelancers/~01362e28498f580a22)
-- Website: [The Town Forum](https://thetownforum.com)
