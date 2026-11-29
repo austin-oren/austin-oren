@@ -31,12 +31,6 @@ I have 11 years in data analysis and engineering across capital markets, finance
 
 These are portfolio samples built with synthetic data, not client or employer data.
 
-### Capital Flows Analytics (flagship)
-
-Synthetic capital-markets dashboard for fund flows and portfolio analytics.
-
-- Live demo: [Capital Flows Analytics on muse.ai](https://muse.ai/s/capital-flows-analytics-dashboard-mg6hxxnxpn4hxo)
-
 ### AI Insights Demo
 
 MCP-style agent demo: Claude tool routing over Postgres and HubSpot-style data.
